@@ -60,6 +60,7 @@
       "keeweb"
       "microsoft-outlook"
       "microsoft-teams"
+      "obsidian"
       "postman"
       "phpstorm"
       "raycast"

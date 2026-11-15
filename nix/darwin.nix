@@ -47,6 +47,7 @@
     ];
 
     casks = [
+      "anomalyco/tap/hex"
       "claude"
       "claude-code"
       "docker-desktop"

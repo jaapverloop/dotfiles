@@ -47,6 +47,7 @@
     ];
 
     casks = [
+      "claude"
       "claude-code"
       "docker-desktop"
       "dropbox"

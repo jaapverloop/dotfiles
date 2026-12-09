@@ -1,6 +1,6 @@
 set shell := ["bash", "-euo", "pipefail", "-c"]
 
-config_dirs := "bat delta dnsmasq ghostty git herdr nvim oh-my-posh tmux yazi zsh"
+config_dirs := "bat delta dnsmasq ghostty git herdr nvim oh-my-posh rex tmux yazi zsh"
 home_files := ".editorconfig .hushlogin .zshenv"
 
 default:

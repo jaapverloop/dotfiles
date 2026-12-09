@@ -37,21 +37,15 @@
     taps = builtins.attrNames config.nix-homebrew.taps;
 
     brews = [
-      "coderabbitai/tap/git-gtr"
       "gnupg"
       "herdr"
-      "hunk"
-      "mariadb"
       "pinentry-mac"
-      "redis"
     ];
 
     casks = [
       "anomalyco/tap/hex"
-      "claude"
       "claude-code"
       "docker-desktop"
-      "dropbox"
       "figma"
       "firefox"
       "flux-app"

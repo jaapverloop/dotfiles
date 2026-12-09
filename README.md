@@ -14,14 +14,6 @@ finish before continuing.
 xcode-select --install
 ```
 
-Install Nix.
-
-```sh
-curl --proto '=https' --tlsv1.2 -sSf -L https://install.determinate.systems/nix | sh -s -- install --no-confirm
-```
-
-Open a new terminal so `nix` is on your `PATH`.
-
 ## Installation
 
 Open a terminal, navigate to the folder where you want to clone this repository,
@@ -35,31 +27,24 @@ cd dotfiles
 Alternatively, if `git` is not installed yet, download the repository as a ZIP
 from [GitHub](https://github.com/jaapverloop/dotfiles) and extract it.
 
-Build the system with the following command and follow the instructions:
+Install Homebrew, the packages and apps from the `Brewfile`, the config
+symlinks and the macOS settings:
 
 ```sh
-./rebuild.sh
+./setup.sh
 ```
 
-## Update
+## Maintenance
 
-Open a terminal, navigate to the folder where this repository is cloned, and
-execute the following commands:
+Maintenance tasks are [just](https://github.com/casey/just) recipes. Run
+`just` in the repository folder to list them, for example:
 
 ```sh
 git pull
-./rebuild.sh
+just upgrade
 ```
 
-## Catppuccin themes
-
-This repository uses the Catppuccin theme. To update the theme files, open a
-terminal, navigate to the folder where this repository is cloned and execute the
-following command.
-
-```sh
-./update-theme.sh
-```
+This repository uses the Catppuccin theme; `just theme` updates the theme files.
 
 ## GPG Signing
 

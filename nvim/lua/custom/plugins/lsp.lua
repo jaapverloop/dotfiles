@@ -10,7 +10,7 @@ return {
         capabilities = require('blink.cmp').get_lsp_capabilities(),
       })
 
-      -- Servers are installed via Nix (see nix/home.nix), so we just enable
+      -- Servers are installed via Homebrew (see Brewfile), so we just enable
       -- them here. vim.lsp.enable loads lsp/<name>.lua from nvim-lspconfig.
       vim.lsp.enable({
         'clangd',

@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/logo.svg" width="120" alt=""></p>
+
 # Dotfiles
 
 This repository contains my personal dotfiles.

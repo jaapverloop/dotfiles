@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <style>
+    .o{fill:#313244}.y{fill:#f9e2af}.g{fill:#a6e3a1}.t{fill:#94e2d5}.b{fill:#89b4fa}.m{fill:#cba6f7}.p{fill:#fab387}
+    @media (prefers-color-scheme: light){.o{fill:#ccd0da}.y{fill:#df8e1d}.g{fill:#40a02b}.t{fill:#179299}.b{fill:#1e66f5}.m{fill:#8839ef}.p{fill:#fe640b}}
+  </style>
+  <circle cx="20" cy="20" r="7.5" class="y"/>
+  <circle cx="40" cy="20" r="5" class="o"/>
+  <circle cx="60" cy="20" r="5" class="o"/>
+  <circle cx="80" cy="20" r="5" class="o"/>
+  <circle cx="100" cy="20" r="5" class="o"/>
+  <circle cx="20" cy="40" r="5" class="o"/>
+  <circle cx="40" cy="40" r="7.5" class="g"/>
+  <circle cx="60" cy="40" r="5" class="o"/>
+  <circle cx="80" cy="40" r="5" class="o"/>
+  <circle cx="100" cy="40" r="5" class="o"/>
+  <circle cx="20" cy="60" r="5" class="o"/>
+  <circle cx="40" cy="60" r="5" class="o"/>
+  <circle cx="60" cy="60" r="7.5" class="t"/>
+  <circle cx="80" cy="60" r="5" class="o"/>
+  <circle cx="100" cy="60" r="5" class="o"/>
+  <circle cx="20" cy="80" r="5" class="o"/>
+  <circle cx="40" cy="80" r="7.5" class="b"/>
+  <circle cx="60" cy="80" r="5" class="o"/>
+  <circle cx="80" cy="80" r="5" class="o"/>
+  <circle cx="100" cy="80" r="5" class="o"/>
+  <circle cx="20" cy="100" r="7.5" class="m"/>
+  <circle cx="40" cy="100" r="5" class="o"/>
+  <circle cx="60" cy="100" r="5" class="o"/>
+  <circle cx="80" cy="100" r="5" class="o"/>
+  <circle cx="100" cy="100" r="8" class="p"/>
+</svg>

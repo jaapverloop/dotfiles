@@ -53,6 +53,7 @@
       "fork"
       "ghostty"
       "google-chrome"
+      "hyprmac"
       "keeweb"
       "microsoft-outlook"
       "microsoft-teams"

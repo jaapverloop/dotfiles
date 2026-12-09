@@ -1,12 +1,12 @@
 set shell := ["bash", "-euo", "pipefail", "-c"]
 
-config_dirs := "bat delta ghostty git herdr nvim oh-my-posh tmux yazi zsh"
+config_dirs := "bat delta dnsmasq ghostty git herdr nvim oh-my-posh tmux yazi zsh"
 home_files := ".editorconfig .hushlogin .zshenv"
 
 default:
     @just --list
 
-setup: install link macos
+setup: install link dns macos
 
 install:
     brew bundle
@@ -41,6 +41,17 @@ link:
     for d in {{ config_dirs }}; do link "{{ justfile_directory() }}/$d" "$config_home/$d"; done
     for f in {{ home_files }}; do link "{{ justfile_directory() }}/$f" "$HOME/$f"; done
     link "{{ justfile_directory() }}/sublime" "$HOME/Library/Application Support/Sublime Text/Packages/User"
+
+dns:
+    mkdir -p "$(brew --prefix)/etc/dnsmasq.d"
+    ln -sfn "${XDG_CONFIG_HOME:-$HOME/.config}/dnsmasq/dnsmasq.conf" "$(brew --prefix)/etc/dnsmasq.d/dotfiles.conf"
+    sudo mkdir -p /etc/resolver
+    echo "nameserver 127.0.0.1" | sudo tee /etc/resolver/test > /dev/null
+    sudo brew services restart dnsmasq
+
+traefik:
+    docker network inspect traefik > /dev/null 2>&1 || docker network create traefik
+    docker compose --file traefik/compose.yaml up --detach
 
 macos:
     defaults write NSGlobalDomain KeyRepeat -int 2

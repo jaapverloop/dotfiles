@@ -1,0 +1,21 @@
+name: traefik
+
+services:
+  traefik:
+    image: traefik:v3.8
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:80:80"
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock:ro
+      - ./traefik.yaml:/etc/traefik/traefik.yaml:ro
+    networks:
+      - traefik
+    labels:
+      - traefik.enable=true
+      - traefik.http.routers.dashboard.rule=Host(`traefik.test`)
+      - traefik.http.routers.dashboard.service=api@internal
+
+networks:
+  traefik:
+    external: true

@@ -18,3 +18,5 @@ junk/
 __pycache__
 
 .phpactor.json
+
+**/.claude/settings.local.json

@@ -40,6 +40,7 @@ link:
     mkdir -p "$config_home"
     for d in {{ config_dirs }}; do link "{{ justfile_directory() }}/$d" "$config_home/$d"; done
     for f in {{ home_files }}; do link "{{ justfile_directory() }}/$f" "$HOME/$f"; done
+    link "{{ justfile_directory() }}/sublime" "$HOME/Library/Application Support/Sublime Text/Packages/User"
 
 macos:
     defaults write NSGlobalDomain KeyRepeat -int 2

@@ -1,0 +1,7 @@
+*.cache/
+*-ca-bundle
+*.ca-bundle
+*.last-run
+*.crt
+Formatter.quick-options
+formatter.assets/

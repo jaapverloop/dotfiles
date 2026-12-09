@@ -20,3 +20,7 @@ __pycache__
 .phpactor.json
 
 **/.claude/settings.local.json
+
+# Local Docker Compose overrides
+docker-compose.override.yml
+compose.override.yaml

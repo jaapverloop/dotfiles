@@ -37,11 +37,13 @@ brew "pass" # password manager on top of GPG
 brew "pinentry-mac" # passphrase dialog, set in ~/.gnupg/gpg-agent.conf
 
 # Neovim
+brew "lua-language-server"
 brew "phpantom-lsp"
 brew "pyright"
 brew "tailwindcss-language-server"
 brew "tree-sitter-cli" # compiles nvim-treesitter parsers
-brew "vscode-langservers-extracted" # html, cssls and eslint servers
+brew "typescript-language-server"
+brew "vscode-langservers-extracted" # html, cssls, eslint and jsonls servers
 
 cask "anomalyco/tap/hex", trusted: true
 cask "claude-code"

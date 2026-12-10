@@ -222,6 +222,13 @@ require('snacks').setup({
   },
 })
 
+-- snacks: no autocomplete in the picker input, its popup stops the list from filtering
+vim.api.nvim_create_autocmd('FileType', {
+  group = augroup,
+  pattern = 'snacks_picker_input',
+  callback = function(args) vim.bo[args.buf].autocomplete = false end,
+})
+
 -- snacks: picker keymaps
 vim.keymap.set('n', '<leader>ff', function() Snacks.picker.files() end, { desc = 'Find files' })
 vim.keymap.set('n', '<leader>fb', function() Snacks.picker.buffers() end, { desc = 'Find buffers' })

@@ -6,7 +6,7 @@ home_files := ".editorconfig .hushlogin .zshenv"
 default:
     @just --list
 
-setup: install link dns macos
+setup: install link dns macos rectangle
 
 install:
     brew bundle
@@ -64,6 +64,11 @@ macos:
     defaults write com.apple.driver.AppleBluetoothMultitouch.trackpad TrackpadRightClick -bool true
     defaults write com.apple.driver.AppleBluetoothMultitouch.trackpad TrackpadCornerSecondaryClick -int 2
     killall Dock Finder || true
+
+rectangle:
+    defaults import com.knollsoft.Rectangle rectangle/com.knollsoft.Rectangle.plist
+    killall Rectangle || true
+    open -a Rectangle
 
 theme:
     mkdir -p {bat,delta,ghostty}/themes
